@@ -25,9 +25,9 @@ const TAG_THEMES = [
     badgeBg: 'bg-surface/90 text-ink',
   },
   {
-    bg: 'bg-sun/35 border-sun/55',
+    bg: 'bg-sun/65 border-ink/20',
     tilt: 'lg:rotate-[1.5deg]',
-    badgeBg: 'bg-surface/90 text-ink',
+    badgeBg: 'bg-surface/95 text-ink',
   },
 ] as const;
 
@@ -51,10 +51,10 @@ export function GroomingBandSection() {
       className="relative overflow-hidden bg-surface py-16 md:py-20 lg:py-24 border-t border-border/70"
     >
       {/* Huellas sutiles en márgenes */}
-      <div aria-hidden="true" className="pointer-events-none absolute -left-8 top-20 text-lila/35 -rotate-12 hidden xl:block">
+      <div aria-hidden="true" className="pointer-events-none absolute -left-8 top-20 text-wawau-turquoise/30 -rotate-12 hidden xl:block">
         <PawPrint className="h-32 w-32 fill-current" />
       </div>
-      <div aria-hidden="true" className="pointer-events-none absolute -right-6 bottom-28 text-durazno/45 rotate-12 hidden xl:block">
+      <div aria-hidden="true" className="pointer-events-none absolute -right-6 bottom-28 text-wawau-orange/30 rotate-12 hidden xl:block">
         <PawPrint className="h-24 w-24 fill-current" />
       </div>
 

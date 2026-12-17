@@ -43,7 +43,7 @@ export function ReviewsMarqueeSection() {
 
           <Marquee
             fadeFromClass="from-[#EAE4FC]"
-            ariaLabel="Reseñas de clientes de Luvox Pet"
+            ariaLabel="Reseñas de clientes de Wawau"
           >
             {reviews.map((review, idx) => (
               <article

@@ -1198,7 +1198,7 @@ export default function GroomingPage() {
                 <UserCheck className="h-4 w-4 text-primary" aria-hidden="true" />
                 Firmado por Camila, Diego y Valeria
               </span>
-              <span className="font-mono">Luvox Pet · Lima</span>
+              <span className="font-mono">Wawau · Lima</span>
             </div>
           </div>
         </div>

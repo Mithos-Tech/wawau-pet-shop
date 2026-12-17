@@ -61,7 +61,7 @@ export function HeroSection() {
             <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[28px] border border-border shadow-[var(--shadow-lift)]">
               <ImageWithFallback
                 src="/img/hero/after.jpg"
-                alt="Mascota recién peinada después de su baño en Luvox Pet"
+                alt="Mascota recién peinada después de su baño en Wawau"
                 variant="hero-after"
                 pastel="lila"
                 sizes="(max-width: 1024px) 100vw, 896px"
@@ -81,10 +81,10 @@ export function HeroSection() {
       className="relative h-[250svh] bg-base"
     >
       <div className="sticky top-16 flex h-[calc(100svh-4rem)] min-h-[580px] flex-col justify-center overflow-hidden">
-        <div aria-hidden="true" className="pointer-events-none absolute -left-8 top-12 text-lila/45 rotate-[-18deg] hidden md:block">
+        <div aria-hidden="true" className="pointer-events-none absolute -left-8 top-12 text-wawau-turquoise/35 rotate-[-18deg] hidden md:block">
           <PawPrint className="h-32 w-32 fill-current" />
         </div>
-        <div aria-hidden="true" className="pointer-events-none absolute -right-6 bottom-16 text-durazno/55 rotate-[22deg] hidden md:block">
+        <div aria-hidden="true" className="pointer-events-none absolute -right-6 bottom-16 text-wawau-orange/35 rotate-[22deg] hidden md:block">
           <PawPrint className="h-28 w-28 fill-current" />
         </div>
 
@@ -159,7 +159,7 @@ export function HeroSection() {
               <div className="absolute inset-0">
                 <ImageWithFallback
                   src="/img/hero/before.jpg"
-                  alt="Mascota antes de su baño en Luvox Pet, con pelaje despeinado"
+                  alt="Mascota antes de su baño en Wawau, con pelaje despeinado"
                   variant="hero-before"
                   pastel="durazno"
                   sizes="(max-width: 1024px) 100vw, 896px"
@@ -198,9 +198,9 @@ export function HeroSection() {
               <m.div
                 animate={{ y: [0, -4, 0] }}
                 transition={{ duration: 3.6, repeat: Infinity, ease: 'easeInOut' }}
-                className="pointer-events-none absolute bottom-3.5 left-3.5 sm:bottom-4 sm:left-4 z-30 inline-flex items-center gap-2 rounded-full border border-border bg-surface/95 px-3 py-1.5 sm:px-3.5 sm:py-2 text-[0.72rem] sm:text-xs font-mono font-medium text-ink shadow-[var(--shadow-soft)] backdrop-blur-sm"
+                className="pointer-events-none absolute bottom-3.5 left-3.5 sm:bottom-4 sm:left-4 z-30 inline-flex items-center gap-2 rounded-full border border-ink/20 bg-wawau-lime px-3 py-1.5 sm:px-3.5 sm:py-2 text-[0.72rem] sm:text-xs font-mono font-semibold text-ink shadow-[var(--shadow-soft)]"
               >
-                <Sparkles className="h-3.5 w-3.5 text-primary shrink-0" aria-hidden="true" />
+                <Sparkles className="h-3.5 w-3.5 text-ink shrink-0" aria-hidden="true" />
                 <span>Baño desde S/ 45</span>
               </m.div>
 
@@ -209,7 +209,7 @@ export function HeroSection() {
                 transition={{ duration: 4.1, repeat: Infinity, ease: 'easeInOut', delay: 0.4 }}
                 className="pointer-events-none absolute bottom-3.5 right-3.5 sm:bottom-4 sm:right-4 z-30 inline-flex items-center gap-2 rounded-full border border-border bg-surface/95 px-3 py-1.5 sm:px-3.5 sm:py-2 text-[0.72rem] sm:text-xs font-mono font-medium text-ink shadow-[var(--shadow-soft)] backdrop-blur-sm"
               >
-                <Truck className="h-3.5 w-3.5 text-primary shrink-0" aria-hidden="true" />
+                <Truck className="h-3.5 w-3.5 text-success shrink-0" aria-hidden="true" />
                 <span>Entrega en Lima</span>
               </m.div>
             </div>

@@ -1,12 +1,12 @@
 export type PastelTone = 'lila' | 'durazno' | 'menta';
 
 export const BRAND = {
-  name: 'Luvox Pet',
-  wordmarkUpper: 'LUVOX PET',
+  name: 'Wawau',
+  wordmarkUpper: 'WAWAU',
   city: 'Lima, Perú',
-  studioAddress: 'Calle Los Pinos 248, Miraflores · Lima (dirección ficticia)',
-  tagline: 'Grooming sin apuros y pet shop curado para perros y gatos en Lima.',
-  demoNotice: 'Sitio de demostración · datos ficticios · sin pagos reales',
+  studioAddress: 'Lima Metropolitana · Perú (dirección referencial de demostración)',
+  tagline: 'Pet shop y estudio de grooming para perros y gatos en Lima.',
+  demoNotice: 'Wawau · Sitio de demostración · datos ficticios · sin pagos reales',
   demoContactToast: 'Demo: este contacto está deshabilitado',
   currencySymbol: 'S/',
   freeShippingThresholdCents: 15000,
@@ -18,12 +18,12 @@ export const BRAND = {
     {
       method: 'Yape',
       number: '999 999 999',
-      holder: 'Luvox Pet DEMO',
+      holder: 'Wawau DEMO',
     },
     {
       method: 'Plin',
       number: '999 999 999',
-      holder: 'Luvox Pet DEMO',
+      holder: 'Wawau DEMO',
     },
   ],
   hasHeroVideo: false,

@@ -22,6 +22,12 @@ const cardPastelBg: Record<Category['pastel'], string> = {
   menta: 'bg-menta/80 hover:bg-menta border-menta',
 };
 
+const iconAccentClass: Record<Category['pastel'], string> = {
+  lila: 'text-primary',
+  durazno: 'text-[#C45500]',
+  menta: 'text-success',
+};
+
 export function CategoriesSection() {
   const categories = getCategories();
   const prefersReduced = useReducedMotion();
@@ -84,7 +90,12 @@ export function CategoriesSection() {
                       pastel={category.pastel}
                       variant="product"
                     />
-                    <span className="absolute left-3 top-3 flex h-9 w-9 items-center justify-center rounded-xl bg-surface/90 text-ink shadow-xs">
+                    <span
+                      className={cn(
+                        'absolute left-3 top-3 flex h-9 w-9 items-center justify-center rounded-xl bg-surface/95 shadow-xs',
+                        iconAccentClass[category.pastel],
+                      )}
+                    >
                       <Icon className="h-4 w-4" aria-hidden="true" />
                     </span>
                   </div>

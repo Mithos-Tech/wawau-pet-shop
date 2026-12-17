@@ -21,7 +21,7 @@ export function RestockReminderSection() {
           {/* Parte superior en índigo profundo */}
           <div className="grid items-center gap-8 p-7 sm:p-9 md:p-10 lg:p-12 md:grid-cols-12">
             <div className="md:col-span-6 space-y-4">
-              <SectionLabel index="08" label="Reposición programada" className="text-lila [&>span:first-child]:text-white" />
+              <SectionLabel index="08" label="Reposición programada" className="text-wawau-lime [&>span:first-child]:text-white" />
               <h2
                 id="restock-heading"
                 className="font-display font-semibold text-white"
@@ -54,11 +54,11 @@ export function RestockReminderSection() {
               <div className="rounded-[24px] border border-white/15 bg-white/10 p-5 sm:p-6 backdrop-blur-xs space-y-4">
                 <div className="flex items-center justify-between border-b border-white/15 pb-3.5">
                   <div className="flex items-center gap-3">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-menta text-ink">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-wawau-turquoise text-ink">
                       <BellRing className="h-5 w-5" aria-hidden="true" />
                     </span>
                     <div>
-                      <p className="font-mono text-xs text-lila">Mensaje de ejemplo</p>
+                      <p className="font-mono text-xs text-wawau-turquoise">Mensaje de ejemplo</p>
                       <p className="font-semibold text-white">Croquetas pollo y arroz · 7.5 kg</p>
                     </div>
                   </div>
@@ -68,7 +68,7 @@ export function RestockReminderSection() {
                 </div>
 
                 <p className="rounded-2xl bg-surface text-ink p-4 text-sm leading-relaxed">
-                  “Hola, somos Luvox Pet. Según tu último pedido, a Milo le quedan unos 5 días de croquetas. ¿Te enviamos otra bolsa a Miraflores hoy en la tarde?”
+                  “Hola, somos Wawau. Según tu último pedido, a Milo le quedan unos 5 días de croquetas. ¿Te enviamos otra bolsa a Miraflores hoy en la tarde?”
                 </p>
               </div>
             </div>

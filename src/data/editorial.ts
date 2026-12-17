@@ -311,7 +311,7 @@ export const FAQS: FaqItem[] = [
   {
     id: 'faq-2',
     question: '¿Usan jaulas para secar o esperar?',
-    answer: 'No. En Luvox Pet tenemos política de cero jaulas de secado ni espera encerrada. Tu engreído descansa en corrales amplios o junto a su estilista.',
+    answer: 'No. En Wawau tenemos política de cero jaulas de secado ni espera encerrada. Tu engreído descansa en corrales amplios o junto a su estilista.',
   },
   {
     id: 'faq-3',
@@ -336,11 +336,11 @@ export const FAQS: FaqItem[] = [
   {
     id: 'faq-7',
     question: '¿Ofrecen consultas veterinarias o diagnósticos médicos?',
-    answer: 'No. Luvox Pet es exclusivamente un estudio de grooming estético y pet shop. Para cualquier consulta de salud siempre recomendamos acudir a tu veterinaria de confianza.',
+    answer: 'No. Wawau es exclusivamente un estudio de grooming estético y pet shop. Para cualquier consulta de salud siempre recomendamos acudir a tu veterinaria de confianza.',
   },
   {
     id: 'faq-8',
     question: '¿Qué medios de pago aceptan en este sitio de demostración?',
-    answer: 'Este sitio es una demostración interactiva sin cobros reales. En la interfaz mostramos los métodos de referencia Yape y Plin (999 999 999 · Luvox Pet DEMO).',
+    answer: 'Este sitio es una demostración interactiva sin cobros reales. En la interfaz mostramos los métodos de referencia Yape y Plin (999 999 999 · Wawau DEMO).',
   },
 ];

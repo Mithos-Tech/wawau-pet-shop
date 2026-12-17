@@ -30,7 +30,7 @@ export default function JournalPage() {
     <section className="bg-base py-12 sm:py-16 md:py-20">
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6 md:px-8 space-y-10">
         <div className="max-w-2xl space-y-3">
-          <SectionLabel index="07" label="Diario de Luvox Pet" />
+          <SectionLabel index="07" label="Diario de Wawau" />
           <h1
             className="font-display font-semibold text-ink"
             style={{ fontSize: 'var(--text-h2)' }}

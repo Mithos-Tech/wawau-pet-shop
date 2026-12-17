@@ -146,7 +146,7 @@ export const useCartStore = create<CartState>()(
       },
     }),
     {
-      name: 'luvox-pet-cart-v1',
+      name: 'wawau-cart-v1',
       storage: createJSONStorage(() => localStorage),
       partialize: (state) => ({ items: state.items }),
     },

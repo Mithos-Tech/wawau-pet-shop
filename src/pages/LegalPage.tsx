@@ -23,15 +23,15 @@ const LEGAL_CONTENT: Record<
       {
         title: '1. Naturaleza del sitio de demostración',
         body: [
-          'Luvox Pet es un prototipo interactivo en modo local diseñado para mostrar el flujo de tienda para mascotas y reservas de grooming en Lima Metropolitana. No procesa cobros reales ni genera obligaciones comerciales vinculantes.',
-          'Todos los importes se muestran de manera referencial en soles peruanos (S/) y los datos de cuentas bancarias o billeteras Yape/Plin (999 999 999 · Luvox Pet DEMO) son ficticios.',
+          'Wawau es un prototipo interactivo en modo local diseñado para mostrar el flujo de tienda para mascotas y reservas de grooming en Lima Metropolitana. No procesa cobros reales ni genera obligaciones comerciales vinculantes.',
+          'Todos los importes se muestran de manera referencial en soles peruanos (S/) y los datos de cuentas bancarias o billeteras Yape/Plin (999 999 999 · Wawau DEMO) son ficticios.',
         ],
       },
       {
         title: '2. Reservas de stock y citas de grooming',
         body: [
           'Al confirmar un pedido en la tienda demo, los productos se reservan localmente en tu navegador por un plazo referencial de 24 horas. En el caso de citas de grooming, la retención del horario dura 120 minutos en espera del comprobante referencial.',
-          'Luvox Pet brinda servicios exclusivos de estética canina/felina y venta de accesorios y alimento. No presta servicios veterinarios ni emite diagnósticos médicos.',
+          'Wawau brinda servicios exclusivos de estética canina/felina y venta de accesorios y alimento. No presta servicios veterinarios ni emite diagnósticos médicos.',
         ],
       },
       {
@@ -50,7 +50,7 @@ const LEGAL_CONTENT: Record<
       {
         title: '1. Marco referencial peruano',
         body: [
-          'Esta política ilustra cómo Luvox Pet trataría la información personal de acuerdo con la Ley N.° 29733, Ley de Protección de Datos Personales del Perú, y su Reglamento aprobado por Decreto Supremo N.° 003-2013-JUS.',
+          'Esta política ilustra cómo Wawau trataría la información personal de acuerdo con la Ley N.° 29733, Ley de Protección de Datos Personales del Perú, y su Reglamento aprobado por Decreto Supremo N.° 003-2013-JUS.',
           'En esta versión de demostración en modo local, toda la información ingresada se guarda únicamente en el almacenamiento local (localStorage) de tu propio navegador y no se transmite a servidores externos.',
         ],
       },

@@ -10,7 +10,7 @@ interface PillProps {
 const variantStyles: Record<NonNullable<PillProps['variant']>, string> = {
   neutral: 'bg-base text-ink border border-border',
   primary: 'bg-primary text-white border border-primary',
-  sun: 'bg-sun/25 text-ink border border-sun/60',
+  sun: 'bg-sun/65 text-ink border border-ink/20',
   lila: 'bg-lila/70 text-ink border border-lila',
   durazno: 'bg-durazno/80 text-ink border border-durazno',
   menta: 'bg-menta/80 text-ink border border-menta',

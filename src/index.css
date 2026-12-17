@@ -19,6 +19,11 @@
   --color-border: var(--border);
   --color-success: var(--success);
   --color-error: var(--error);
+  --color-wawau-violet: var(--wawau-violet);
+  --color-wawau-turquoise: var(--wawau-turquoise);
+  --color-wawau-orange: var(--wawau-orange);
+  --color-wawau-lime: var(--wawau-lime);
+  --color-wawau-navy: var(--wawau-navy);
 
   --font-display: "Fraunces Variable", Georgia, serif;
   --font-sans: "Instrument Sans Variable", system-ui, -apple-system, sans-serif;

@@ -2,7 +2,7 @@ import { createSeedAppointments, SEED_DEMO_PETS } from '@/src/data/grooming';
 import { PRODUCT_VARIANTS } from '@/src/data/products';
 import type { Appointment, Complaint, Order, Pet } from '@/src/types/domain';
 
-export const LOCAL_DB_STORAGE_KEY = 'luvoxpet_local_db';
+export const LOCAL_DB_STORAGE_KEY = 'wawau_local_db';
 
 export interface LocalDbState {
   version: 2;

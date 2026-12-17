@@ -59,7 +59,7 @@ export const useAuthStore = create<AuthState>()(
       logout: () => set({ user: null }),
     }),
     {
-      name: 'luvox-pet-auth-v1',
+      name: 'wawau-auth-v1',
       storage: createJSONStorage(() => localStorage),
       partialize: (state) => ({ user: state.user }),
     },

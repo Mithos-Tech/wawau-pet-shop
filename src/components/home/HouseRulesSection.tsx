@@ -83,7 +83,7 @@ export function HouseRulesSection() {
               <div className="aspect-[4/3] overflow-hidden rounded-xl border border-border/60">
                 <ImageWithFallback
                   src="/img/team/estudio-salon.jpg"
-                  alt="Ambiente tranquilo del salón Luvox Pet con secado manual"
+                  alt="Ambiente tranquilo del salón Wawau con secado manual"
                   fallbackLabel="Secado suave · Sin jaulas"
                   pastel="menta"
                   variant="team"

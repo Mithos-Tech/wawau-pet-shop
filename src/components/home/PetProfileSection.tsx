@@ -118,14 +118,14 @@ export function PetProfileSection() {
                   className="pointer-events-none absolute right-5 top-5 hidden sm:flex h-16 w-16 rotate-12 flex-col items-center justify-center rounded-full border-2 border-dashed border-menta bg-menta/30 text-center font-mono text-[0.58rem] font-medium leading-tight text-ink/75"
                 >
                   <PawPrint className="h-3.5 w-3.5 mb-0.5 text-ink/60" />
-                  <span>LUVOX</span>
+                  <span>WAWAU</span>
                   <span>SALÓN</span>
                 </div>
 
                 <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border pb-4 pr-0 sm:pr-20">
                   <div>
                     <span className="font-mono text-[0.7rem] tracking-wider text-ink-soft uppercase">
-                      Luvox Pet · Ficha de grooming
+                      Wawau · Ficha de grooming
                     </span>
                     <h3 className="font-display text-2xl sm:text-3xl font-semibold text-ink">
                       {pet.name}

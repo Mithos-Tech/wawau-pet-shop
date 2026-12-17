@@ -139,7 +139,7 @@ export function Footer() {
             <p className="pt-2 text-xs leading-relaxed text-white/80">
               {districts.map((d) => d.name).join(' · ')}
             </p>
-            <p className="font-mono text-xs text-menta">
+            <p className="font-mono text-xs text-wawau-lime">
               Envío gratis desde S/ 150.00
             </p>
           </div>
