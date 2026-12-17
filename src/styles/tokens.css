@@ -1,0 +1,26 @@
+:root {
+  --base: #FBFAFF;
+  --surface: #FFFFFF;
+  --ink: #1F1B4E;
+  --ink-soft: #5B5880;
+  --primary: #5C5AE0;
+  --primary-hover: #4A48C9;
+  --lila: #E8C8F5;
+  --durazno: #FFD9B8;
+  --menta: #CDF5D3;
+  --sun: #FCC03C;
+  --border: #E7E4F5;
+  --success: #1F8A5B;
+  --error: #C23B3B;
+
+  --radius-card: 24px;
+  --radius-card-sm: 16px;
+  --radius-hero: 28px;
+  --shadow-soft: 0 12px 32px -12px rgba(31, 27, 78, 0.08), 0 2px 8px -2px rgba(31, 27, 78, 0.04);
+  --shadow-lift: 0 18px 40px -14px rgba(31, 27, 78, 0.14), 0 4px 12px -2px rgba(31, 27, 78, 0.06);
+
+  --text-hero: clamp(2.65rem, 6vw, 4.75rem);
+  --text-h2: clamp(1.9rem, 3.6vw, 3rem);
+  --text-h3: clamp(1.25rem, 2vw, 1.5rem);
+  --text-body: clamp(1rem, 0.35vw + 0.94rem, 1.125rem);
+}

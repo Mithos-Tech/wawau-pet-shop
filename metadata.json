@@ -1,0 +1,6 @@
+{
+  "name": "Luvox Pet",
+  "description": "Pet shop y grooming boutique en Lima, Perú. Baño, cuidado de pelaje y productos seleccionados para perros y gatos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

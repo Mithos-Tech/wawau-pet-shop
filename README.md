@@ -1,11 +1,21 @@
-<div align="center">
+# Luvox Pet
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Sitio web de demostración para estudio de grooming y pet shop en Lima, Perú, construido con React, TypeScript, Tailwind CSS, Framer Motion, React Router, Zustand y Zod.
 
-  <h1>Built with AI Studio</h2>
+## Modo de ejecución
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Configura la variable de entorno en `.env` (basado en `.env.example`):
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```env
+VITE_MODE=local
+```
 
-</div>
+En modo `local`, el catálogo, el stock, el carrito y los pedidos funcionan íntegramente en el navegador mediante `localStorage`.
+
+## Scripts
+
+- `bun run dev`: inicia el servidor de desarrollo en el puerto 3000.
+- `bun run build`: genera la compilación de producción en `dist/`.
+- `bun run preview`: previsualiza el build de producción.
+- `bun run lint` (`npx tsc --noEmit`): verifica tipos de TypeScript en modo estricto.
+- `bun run clean`: elimina la carpeta `dist/`.
